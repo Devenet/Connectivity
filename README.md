@@ -4,7 +4,7 @@ Light tool to **monitor an Internet connection** from within a local network.
 
 A bash script pings three servers to check external connectivity and logs the results. A PHP dashboard displays those results by month. Data is stored locally as CSV files. No external dependencies for the dashboard.
 
-
+![Connectivity dashboard](https://github.com/user-attachments/assets/d832a30d-7240-47d8-a354-a45ccaad96c3)
 
 - **Summary** — uptime %, incident count, offline time, average latency
 - **Availability** — one block per 5-minute check, coloured by status
